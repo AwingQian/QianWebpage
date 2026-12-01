@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-26T07:02:35.237939+00:00",
+  "updated": "2026-12-01T14:34:34.249070+00:00",
   "source": "https://orcid.org/0000-0001-5389-4157",
   "citations_source": "https://www.crossref.org (is-referenced-by-count)",
-  "total_citations": 33,
+  "total_citations": 35,
   "publications": [
     {
       "year": "2026",
@@ -18,7 +18,7 @@
       "title": "Ecological and Life‐History Correlates of Incubation Attentiveness Differ Between Female‐Only and Biparentally Incubating Passerine Birds",
       "venue": "Global Ecology and Biogeography",
       "url": "https://doi.org/10.1111/geb.70225",
-      "citations": 0
+      "citations": 1
     },
     {
       "year": "2026",
@@ -50,7 +50,7 @@
       "title": "Latitudinal variations in incubation behaviour among uniparental incubating birds",
       "venue": "Journal of Animal Ecology",
       "url": "https://doi.org/10.1111/1365-2656.70022",
-      "citations": 1
+      "citations": 2
     },
     {
       "year": "2024",
