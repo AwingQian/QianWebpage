@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-06T06:02:20.028086+00:00",
+  "updated": "2026-12-11T13:53:13.876902+00:00",
   "source": "https://orcid.org/0000-0001-5389-4157",
   "citations_source": "https://www.crossref.org (is-referenced-by-count)",
-  "total_citations": 35,
+  "total_citations": 37,
   "publications": [
     {
       "year": "2026",
@@ -34,7 +34,7 @@
       "title": "Biparentally incubating Aegithalos concinnus (Black-throated Tit) provide a more stable nest thermal environment than uniparentally incubating A. glaucogularis (Silver-throated Tit)",
       "venue": "Ornithology",
       "url": "https://doi.org/10.1093/ornithology/ukaf025",
-      "citations": 3
+      "citations": 4
     },
     {
       "year": "2025",
@@ -66,7 +66,7 @@
       "title": "The effect of ambient temperature on bird embryonic development: a comparison between uniparental incubating silver‐throated tits and biparental incubating black‐throated tits",
       "venue": "Journal of Avian Biology",
       "url": "https://doi.org/10.1111/jav.03168",
-      "citations": 6
+      "citations": 7
     },
     {
       "year": "2024",
